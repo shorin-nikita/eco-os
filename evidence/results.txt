@@ -1,0 +1,25 @@
+2026-12-23T06:02:40Z
+https://spz4.ru/sitemap.xml
+https://spz4.ru/analog
+https://spz4.ru/analog/6204
+https://spz4.ru/katalog/sharikovye-radialnye/60204
+https://xn--d1aibgijcmik.xn--p1ai/proekty/
+https://xn--d1aibgijcmik.xn--p1ai/proekty/madina/
+https://xn--d1aibgijcmik.xn--p1ai/proekty/tim/
+https://xn--d1aibgijcmik.xn--p1ai/proekty/markus/
+https://pokraska-okon-luxwindow.ru/pokraska-plastikovyh-okon
+https://pokraska-okon-luxwindow.ru/pokraska-alyuminievyh-okon
+OK   СПЗ-4 · в справочнике есть ссылки на 398 из 398 адресов с номером
+OK   6204 Z — 60204
+OK   6204 ZZ — 80204
+OK   6204 → 60204 → 6204
+OK   Мадина · от 3,5 млн ₽ за коробку в каталоге, ответе и описании предложения
+OK   Форма · Смета по проекту «Мадина», 49 м²
+OK   Тим · от 6,7 млн ₽ за коробку в каталоге, ответе и описании предложения
+OK   Форма · Смета по проекту «Тим», 76 м²
+OK   Маркус · от 8,3 млн ₽ за коробку в каталоге, ответе и описании предложения
+OK   Форма · Смета по проекту «Маркус», 94 м²
+OK   ПВХ · JSON-LD · 1290 RUB за погонный метр
+OK   ПВХ · совпадений 4, в HTML 4, в FAQPage 4
+OK   Алюминий · JSON-LD · 1490 RUB за погонный метр
+OK   Алюминий · совпадений 5, в HTML 5, в FAQPage 5
