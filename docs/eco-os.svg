@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="284" viewBox="0 0 1280 284" role="img" aria-labelledby="name description">
+  <title id="name">Eco OS · Движок коммерческих сайтов</title>
+  <desc id="description">Из подтверждённых данных о товаре собирается страница для покупателя, поисковой системы и ИИ.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".38">
+      <stop stop-color="#08172c"/><stop offset="1" stop-color="#112e55"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#699ad7" opacity=".28"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="284" rx="18" fill="url(#sky)"/>
+  <rect x="375" y="0" width="900" height="284" rx="18" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="54" y="152" fill="#f3f8ff" font-size="96" font-weight="700" letter-spacing="-5">Eco<tspan fill="#52a5ff"> OS</tspan></text>
+    <text x="60" y="204" fill="#c6dcfa" font-size="27">Документация 1.0</text>
+    <g fill="none" stroke="#61a8ff" stroke-width="3">
+      <path d="M578 142H682M900 142H994M936 142V73Q936 54 956 54H994M936 142V211Q936 230 956 230H994"/>
+      <path d="m665 134 10 8-10 8m315-104 10 8-10 8m0 72 10 8-10 8m0 72 10 8-10 8"/>
+      <circle cx="936" cy="142" r="5" fill="#b5e4ff"/>
+    </g>
+    <rect x="390" y="107" width="195" height="70" rx="35" fill="#153962" stroke="#6faeff" stroke-width="2"/>
+    <rect x="687" y="107" width="217" height="70" rx="13" fill="#2175ec"/>
+    <g fill="#153962" stroke="#5784ba" stroke-width="1.5">
+      <rect x="1002" y="23" width="226" height="62" rx="12"/>
+      <rect x="1002" y="111" width="226" height="62" rx="12"/>
+      <rect x="1002" y="199" width="226" height="62" rx="12"/>
+    </g>
+    <g text-anchor="middle" fill="#f7fbff" font-weight="600" font-size="29">
+      <text x="488" y="152">Факты</text>
+      <text x="795" y="152">Страница</text>
+      <text x="1115" y="64">Покупатель</text>
+      <text x="1115" y="152">Поиск</text>
+      <text x="1115" y="240">ИИ</text>
+    </g>
+  </g>
+</svg>
